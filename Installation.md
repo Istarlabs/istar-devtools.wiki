@@ -33,6 +33,19 @@ The RPM repository the packages are published to is private, so it is of no use 
 releases page is the way to get the package. How such packages are built and published is described in
 [RPM Packages](https://github.com/Istarlabs/devscripts/wiki/RPM-Packages) in the devscripts wiki.
 
+To build the RPM yourself, which also works without the release:
+
+```
+sudo dnf install rpm-build
+git clone --recursive https://github.com/Istarlabs/istar-devtools
+cd istar-devtools
+python3 Scripts/rpm.py build
+sudo dnf install ~/.cache/devscripts/rpm/istar-devtools-*.rpm
+```
+
+Clone with `--recursive` (it brings the Scripts submodule) and without `--depth 1`, since the package version counts
+the commits. Rust and the build libraries are needed as for [building from source](#from-source).
+
 ## From source
 
 A current stable Rust toolchain is required.
