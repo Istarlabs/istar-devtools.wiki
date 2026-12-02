@@ -21,13 +21,17 @@ curl.exe -L -O <asset-url>
 
 ## Fedora and other RPM systems
 
-Install the `.rpm` of the release, or use the RPM repository it is published to:
+Install the `.rpm` of the release:
 
 ```
 sudo dnf install ./istar-devtools-<version>.x86_64.rpm
 ```
 
 It needs a Wayland session; the package depends on the Wayland, xkbcommon, EGL and D-Bus libraries and pulls them in.
+
+The RPM repository the packages are published to is private, so it is of no use to anyone else; the `.rpm` on the
+releases page is the way to get the package. How such packages are built and published is described in
+[RPM Packages](https://github.com/Istarlabs/devscripts/wiki/RPM-Packages) in the devscripts wiki.
 
 ## From source
 

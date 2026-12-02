@@ -46,5 +46,6 @@ request; the workflow is described in the repository's `CLAUDE.md` and the
 
 ## Packages
 
-`Scripts/rpm.py build` makes the Fedora RPM, `publish` also sends it to the RPM repository. The version is the
+`Scripts/rpm.py build` makes the Fedora RPM, `publish` also sends it to a private RPM repository (see
+[RPM Packages](https://github.com/Istarlabs/devscripts/wiki/RPM-Packages)). The version is the
 `Cargo.toml` major and minor with the number of commits as the third part.
